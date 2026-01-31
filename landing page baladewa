@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Jual Jamu Ayam Baladewa - Herbal Stamina & Agresivitas Ayam Petarung</title>
+  <meta name="description" content="Jamu Ayam Baladewa: Herbal alami terbukti meningkatkan agresivitas, stamina, dan nafsu makan ayam petarung. Beli sekarang, diskon spesial!">
+  <meta name="keywords" content="jamu ayam petarung, jamu ayam baladewa, obat kuat ayam, herbal ayam aduan, stamina ayam bangkok, doping ayam alami">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="product">
+  <meta property="og:url" content="https://toco.id/listing/jamu-ayam-baladewa-100-butir-herbal-alami-untuk-aggresif-stamina-dan-nafsu-makan">
+  <meta property="og:title" content="Jual Jamu Ayam Baladewa - Rahasia Juara Gelanggang">
+  <meta property="og:description" content="Tingkatkan performa ayam petarung Anda dengan Jamu Baladewa. Stamina tak terbatas, agresif, dan sehat.">
+  <meta property="og:image" content="https://toco-img.azureedge.net/toco/img/image-1751947044713.webp">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://toco.id/listing/jamu-ayam-baladewa-100-butir-herbal-alami-untuk-aggresif-stamina-dan-nafsu-makan">
+  <meta property="twitter:title" content="Jual Jamu Ayam Baladewa - Rahasia Juara Gelanggang">
+  <meta property="twitter:description" content="Tingkatkan performa ayam petarung Anda dengan Jamu Baladewa. Stamina tak terbatas, agresif, dan sehat.">
+  <meta property="twitter:image" content="https://toco-img.azureedge.net/toco/img/image-1751947044713.webp">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/", 
+    "@type": "Product", 
+    "name": "Jamu Ayam Baladewa (100 Butir)",
+    "image": "https://toco-img.azureedge.net/toco/img/image-1751947044713.webp",
+    "description": "Herbal alami untuk meningkatkan agresivitas, stamina, dan nafsu makan ayam petarung.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Baladewa"
+    },
+    "sku": "BALADEWA-100",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://wa.me/6285900470330",
+      "priceCurrency": "IDR",
+      "price": "51600",
+      "priceValidUntil": "2026-12-31",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "24"
+    }
+  }
+  </script>
+  <style>
+    /* VARIABLES */
+    :root {
+      --color-primary: #FFD700;   /* Gold */
+      --color-secondary: #041639; /* Deep Blue/Black */
+      --color-accent: #E31C25;    /* Red for urgency */
+      --color-text: #333;
+      --color-bg: #f8f9fa;
+      --font-heading: 'Oswald', sans-serif;
+      --font-body: 'Roboto', sans-serif;
+    }
+
+    /* FONTS */
+    @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;500&display=swap');
+
+    /* RESET */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: var(--font-body);
+      color: var(--color-text);
+      background: var(--color-bg);
+      line-height: 1.6;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; }
+
+    /* UTILITIES */
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 15px;
+    }
+    .text-center { text-align: center; }
+    .text-primary { color: var(--color-primary); }
+    .text-accent { color: var(--color-accent); }
+    
+    /* BUTTONS */
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      font-size: 1.1rem;
+    }
+    .btn-cta {
+      background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+      color: #fff;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+    }
+    .btn-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.6);
+    }
+
+    /* HEADER */
+    header {
+      background: var(--color-secondary);
+      color: #fff;
+      padding: 15px 0;
+      border-bottom: 2px solid var(--color-primary);
+    }
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      color: var(--color-primary);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: linear-gradient(rgba(4, 22, 57, 0.7), rgba(4, 22, 57, 0.7)),
+                  url('https://images.unsplash.com/photo-1590422588398-251f46452292?q=80&w=2000&auto=format&fit=crop') center/cover;
+      color: #fff;
+      padding: 100px 0;
+      text-align: center;
+    }
+    .hero h1 {
+      font-family: var(--font-heading);
+      font-size: 3.5rem;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+    .hero h1 span { color: var(--color-primary); }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 40px;
+      color: #ddd;
+    }
+
+    /* PRODUCT HIGHLIGHT */
+    .product-highlight {
+      padding: 60px 0;
+      background: #fff;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+    .product-img-box {
+      border: 2px solid #eee;
+      border-radius: 12px;
+      overflow: hidden;
+      padding: 20px;
+      background: #fff;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+    .product-details h2 {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      color: var(--color-secondary);
+      margin-bottom: 15px;
+    }
+    .price {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+    .price-original {
+      text-decoration: line-through;
+      color: #888;
+      font-size: 1.2rem;
+    }
+    .price-current {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      color: var(--color-accent);
+      font-weight: 700;
+    }
+    .stock-label {
+      background: #e6fffa;
+      color: #047481;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+    .description p { margin-bottom: 15px; }
+
+    /* BENEFITS */
+    .benefits {
+      padding: 80px 0;
+      background: var(--color-secondary);
+      color: #fff;
+    }
+    .benefits h2 {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 50px;
+      color: var(--color-primary);
+    }
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .benefit-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    .benefit-card:hover {
+      background: rgba(255,255,255,0.1);
+      transform: translateY(-5px);
+    }
+    .benefit-icon {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      display: block;
+    }
+    .benefit-title {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: var(--color-primary);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #111;
+      color: #777;
+      text-align: center;
+      padding: 30px 0;
+      border-top: 3px solid var(--color-accent);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.5rem; }
+      .product-grid { grid-template-columns: 1fr; }
+      .product-img-box { max-width: 400px; margin: auto; }
+      .product-details { text-align: center; }
+      .price { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-content">
+      <div class="logo">BALADEWA</div>
+      <a href="https://wa.me/6285900470330" class="btn" style="background:var(--color-primary); padding: 8px 18px; font-size:0.9rem; color:#000;">
+        Pesan Sekarang
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>RAHASIA JUARA <br><span>GELANGGANG</span></h1>
+        <p>Jamu Ayam Baladewa: Tingkatkan Agresivitas, Stamina Tak Terbatas, dan Nafsu Makan Maksimal.</p>
+        <a href="https://wa.me/6285900470330?text=Halo%20saya%20mau%20pesan%20Jamu%20Ayam%20Baladewa" class="btn btn-cta">
+          Beli Sekarang - Rp 51.600
+        </a>
+      </div>
+    </section>
+
+    <!-- PRODUCT SPOTLIGHT -->
+    <section class="product-highlight">
+      <div class="container">
+        <div class="product-grid">
+          <div class="product-img-box">
+            <!-- Using placeholder image from original plan, replacing with actual url if possible, or visually similar -->
+            <img src="https://toco-img.azureedge.net/toco/img/image-1751947044713.webp" alt="Botol Jamu Ayam Baladewa isi 100 butir" width="500" height="500" loading="lazy">
+          </div>
+          <div class="product-details">
+            <span class="stock-label">
+            </span>
+            <h2>Jamu Ayam Baladewa (100 Butir)</h2>
+            <div class="price">
+              <span class="price-original">Rp 68.112</span>
+              <span class="price-current">Rp 51.600</span>
+            </div>
+            <div class="description">
+              <p><strong>Herbal Alami Khusus Ayam Petarung.</strong></p>
+              <p>Diformulasikan khusus untuk meningkatkan performa ayam aduan Anda. Terbuat dari bahan-bahan alami pilihan yang aman dan efektif.</p>
+              <ul style="text-align:left; margin: 20px 0; padding-left: 20px;">
+                <li>Meningkatkan agresivitas dalam bertarung</li>
+                <li>Memperpanjang napas dan stamina</li>
+                <li>Menambah nafsu makan ayam</li>
+                <li>Mempercepat pemulihan pasca laga</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/6285900470330?text=Saya%20tertarik%20beli%20Jamu%20Baladewa%20promo%2051.600" class="btn btn-cta">
+              PESAN VIA WHATSAPP
+            </a>
+            <p style="margin-top:15px; font-size:0.9rem; color:#666;">*Bisa Bayar di Tempat (COD) tergantung lokasi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+      <div class="container">
+        <h2>MENGAPA PILIH BALADEWA?</h2>
+        <div class="benefit-grid">
+          <div class="benefit-card">
+            <span class="benefit-icon">🐓</span>
+            <h3 class="benefit-title">Agresif & Ganas</h3>
+            <p>Membangkitkan mental tarung ayam sehingga lebih berani dan agresif menyerang lawan.</p>
+          </div>
+          <div class="benefit-card">
+            <span class="benefit-icon">⚡</span>
+            <h3 class="benefit-title">Stamina Prima</h3>
+            <p>Napas lebih panjang dan tenaga tidak mudah habis, siap bertarung durasi panjang.</p>
+          </div>
+          <div class="benefit-card">
+            <span class="benefit-icon">🥩</span>
+            <h3 class="benefit-title">Nafsu Makan</h3>
+            <p>Menjaga kondisi tubuh ayam tetap ideal dan bugar dengan nafsu makan yang terjaga.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Toko Jamu Ayam Baladewa. All rights reserved.</p>
+      <p style="font-size:0.8rem; margin-top:10px;">Disclaimer: Hasil bisa bervariasi untuk setiap ayam.</p>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT INTERACTIVITY -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      
+      // 1. Smooth Scrolling for Anchor Links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+
+      // 2. Scroll Animation (Fade In Up)
+      const observerOptions = {
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target); // Only animate once
+          }
+        });
+      }, observerOptions);
+
+      // Elements to animate
+      const animatedElements = document.querySelectorAll('.hero h1, .hero p, .btn, .product-img-box, .product-details, .benefit-card');
+      animatedElements.forEach(el => {
+        el.classList.add('fade-in-up');
+        observer.observe(el);
+      });
+
+    });
+  </script>
+
+  <style>
+    /* ANIMATION STYLES */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    
+    .fade-in-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+
+</body>
+</html>
